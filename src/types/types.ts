@@ -2,6 +2,7 @@
 export interface Task {
   id: number;
   name: string;
+  track: string;
 }
 
 // Tipo para uma sessão de estudo
@@ -11,4 +12,9 @@ export interface Session {
   taskName: string;
   time: number; 
   date: string; // formato "YYYY-MM-DD"
+}
+
+export interface SessionListProps {
+  sessions: Session[];
+  activeTab: "hoje" | "historico";
 }

@@ -9,3 +9,11 @@ export const formatTime = (totalSeconds: number): string => {
   const s = (totalSeconds % 60).toString().padStart(2, "0");
   return `${h}:${m}:${s}`;
 };
+
+export function isSameLocalDay(a: Date, b: Date) {
+  return (
+    a.getFullYear() === b.getFullYear() &&
+    a.getMonth() === b.getMonth() &&
+    a.getDate() === b.getDate()
+  );
+}

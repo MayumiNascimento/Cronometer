@@ -6,7 +6,7 @@ interface PieChartComponentProps {
   data: { name: string; value: number }[];
 }
 
-const COLORS = ["#8884d8", "#82ca9d", "#ffc658", "#ff7f7f", "#7fbfff"];
+const COLORS = ["#f7c6e7", "#fde7f3", "#fff1d6", "#ffd6e0", "#dceeff"];
 
 export default function PieChartComponent ({ data }: PieChartComponentProps) {
   if (!data.length) return <p className="text-center text-gray-500 mt-4">Nenhuma atividade.</p>;
